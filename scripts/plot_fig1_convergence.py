@@ -84,10 +84,10 @@ def plot_figure():
     
     # Panel C: Clean, published-ready label
     ax_list[2].set_ylabel(r'Entropy ($S_{\mathrm{vN}}$)', fontsize=12)
-    ax_list[2].set_xlabel('Step', fontsize=12)
+    ax_list[2].set_xlabel('Cycle', fontsize=12)
     
     ax_list[3].set_ylabel(r'$1 + \langle V \rangle / 2\langle T \rangle$', fontsize=12)
-    ax_list[3].set_xlabel('Step', fontsize=12)
+    ax_list[3].set_xlabel('Cycle', fontsize=12)
     ax_list[3].set_yscale('symlog', linthresh=1e-5)
     ax_list[3].axhline(0.0, c='k', ls=':', alpha=0.5)
 
