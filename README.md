@@ -1,7 +1,17 @@
 # Data Repository: Quantum Boltzmann Equation Self-Consistent-Field for the Entropic Regularization of Mean-Field Singularities
 
+[![J. Chem. Phys. Accepted](https://img.shields.io/badge/J.%20Chem.%20Phys.%20(Accepted%2C%202026)-Emerging%20Investigators%20Special%20Collection-10b981.svg?style=flat-square)](https://arxiv.org/abs/2608.14979)
+[![arXiv:2608.14979](https://img.shields.io/badge/Preprint-arXiv%3A2608.14979-B31B1B.svg?style=flat-square)](https://arxiv.org/abs/2608.14979)
+[![Zenodo](https://zenodo.org/badge/DOI/10.5281/zenodo.21940451.svg)](https://doi.org/10.5281/zenodo.21940451)
+[![Gate-Oxide TCAD Demo](https://img.shields.io/badge/Live%20Workstation-pointreyessound.com%2Fdemo-2563eb.svg?style=flat-square)](https://www.pointreyessound.com/demo)
+
 **Author:** Romit Chakraborty  
-**Affiliation:** Point Reyes Sound, Inc., San Francisco, CA, USA  
+**Affiliation:** [Point Reyes Sound, Inc.](https://www.pointreyessound.com), San Francisco, CA, USA  
+**Publication Status:** ***Accepted for publication in The Journal of Chemical Physics (2026, Special Collection on Emerging Investigators)*** · [`arXiv:2608.14979`](https://arxiv.org/abs/2608.14979)  
+**Companion Extensions:**
+- **Molecules (`Q-BECK`):** [*Quantum Boltzmann Equation for Static Correlation with Cumulant Kernel Closure*](https://arxiv.org/abs/2611.17245) (`arXiv:2611.17245`, [GitHub Data](https://github.com/point-reyes-sound/qbeck-static-correlation-data))
+- **Crystalline Solids (`k-Q-BECK`):** [*Quantum Boltzmann Equation for Static Correlation in Crystalline Solids*](https://arxiv.org/abs/2612.03652) (`arXiv:2612.03652`, [GitHub Data](https://github.com/point-reyes-sound/kqbe-solid-state-data))
+- **Interactive Workstation &amp; Narrated Film:** [`pointreyessound.com/demo`](https://www.pointreyessound.com/demo) • [`pointreyessound.com/preview`](https://www.pointreyessound.com/preview)
 
 ## Overview
 This repository contains the computational datasets supporting the manuscript "Quantum Boltzmann Equation Self-Consistent-Field for the Entropic Regularization of Mean-Field Singularities." The data includes absolute energies, decoupled entropies (configurational and von Neumann), Hessian eigenvalues, and convergence cycle counts for the molecular systems presented in the study (H2 dissociation, H3 symmetric dissociation, H4 structural degeneracies, and BeH2 conical intersection).
