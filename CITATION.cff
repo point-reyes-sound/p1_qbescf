@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use this benchmark dataset or reproduction suite, please cite the accompanying Journal of Chemical Physics article."
+title: "p1_qbescf: Benchmark Observables and Reproduction Suite for Quantum Boltzmann Equation Self-Consistent-Field (QBE-SCF)"
+version: "1.0.0"
+date-released: "2026-08-15"
+doi: "10.5281/zenodo.21940451"
+url: "https://www.pointreyessound.com/research/qbe-scf"
+repository-code: "https://github.com/point-reyes-sound/p1_qbescf"
+license: "MIT"
+authors:
+  - family-names: "Chakraborty"
+    given-names: "Romit"
+    orcid: "https://orcid.org/0000-0002-4638-6346"
+    affiliation: "Point Reyes Sound, Inc."
+keywords:
+  - "Quantum Boltzmann Equation"
+  - "Self-Consistent Field"
+  - "Reduced Density Matrix"
+  - "Coulson-Fischer Point"
+  - "Static Correlation"
+  - "Electronic Structure"
+preferred-citation:
+  type: article
+  title: "Quantum Boltzmann Equation Self-Consistent-Field for the Entropic Regularization of Mean-Field Singularities"
+  authors:
+    - family-names: "Chakraborty"
+      given-names: "Romit"
+      orcid: "https://orcid.org/0000-0002-4638-6346"
+      affiliation: "Point Reyes Sound, Inc."
+  journal: "The Journal of Chemical Physics (Accepted, Special Collection on Emerging Investigators)"
+  year: 2026
+  doi: "10.48550/arXiv.2608.14979"
+  url: "https://arxiv.org/abs/2608.14979"
